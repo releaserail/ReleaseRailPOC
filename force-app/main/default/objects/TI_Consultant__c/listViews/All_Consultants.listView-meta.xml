@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>All_Consultants</fullName>
+    <columns>NAME</columns>
+    <columns>Employee_ID__c</columns>
+    <columns>Email__c</columns>
+    <columns>Phone__c</columns>
+    <columns>Active__c</columns>
+    <columns>Login_Email_Status__c</columns>
+    <columns>Failed_Attempts__c</columns>
+    <columns>Locked_Until__c</columns>
+    <filterScope>Everything</filterScope>
+    <label>All Consultants</label>
+</ListView>

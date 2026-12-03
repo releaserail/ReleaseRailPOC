@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Email_New_User_ID__c</fullName>
+    <defaultValue>false</defaultValue>
+    <inlineHelpText>Tick and save to generate a new User ID and email it to the consultant with their Employee ID and the portal link. New consultants with an Email get one automatically.</inlineHelpText>
+    <label>Email New User ID</label>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

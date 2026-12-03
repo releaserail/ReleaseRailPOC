@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Active_Clients</fullName>
+    <columns>NAME</columns>
+    <columns>Billing_Email__c</columns>
+    <columns>CC_Emails__c</columns>
+    <columns>Net_Days__c</columns>
+    <columns>Auto_Send__c</columns>
+    <columns>Active__c</columns>
+    <columns>Billing_City__c</columns>
+    <columns>Billing_State__c</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>Active__c</field>
+        <operation>equals</operation>
+        <value>1</value>
+    </filters>
+    <label>Active Clients</label>
+</ListView>

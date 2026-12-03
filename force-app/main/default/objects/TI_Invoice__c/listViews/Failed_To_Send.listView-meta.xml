@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Failed_To_Send</fullName>
+    <columns>NAME</columns>
+    <columns>Consultant__c</columns>
+    <columns>Client__c</columns>
+    <columns>Period_From__c</columns>
+    <columns>Total_Hours__c</columns>
+    <columns>Total__c</columns>
+    <columns>Status__c</columns>
+    <columns>Invoice_Date__c</columns>
+    <columns>Due_Date__c</columns>
+    <columns>Sent_On__c</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>Status__c</field>
+        <operation>equals</operation>
+        <value>Failed</value>
+    </filters>
+    <label>Failed to Send</label>
+</ListView>

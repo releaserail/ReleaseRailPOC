@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Pay_Rate__c</fullName>
+    <inlineHelpText>Earned by the consultant per hour. Calculated as Bill Rate x (1 - Employer Commission %) when a commission is set; otherwise enter it directly.</inlineHelpText>
+    <label>Consultant Rate</label>
+    <precision>16</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackTrending>false</trackTrending>
+    <type>Currency</type>
+</CustomField>

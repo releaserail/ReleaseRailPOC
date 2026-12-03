@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Hours_Range</fullName>
+    <active>true</active>
+    <description>Each day&apos;s hours must be between 0 and 24.</description>
+    <errorConditionFormula>Mon_Hours__c &lt; 0 || Mon_Hours__c &gt; 24 || Tue_Hours__c &lt; 0 || Tue_Hours__c &gt; 24 || Wed_Hours__c &lt; 0 || Wed_Hours__c &gt; 24 || Thu_Hours__c &lt; 0 || Thu_Hours__c &gt; 24 || Fri_Hours__c &lt; 0 || Fri_Hours__c &gt; 24 || Sat_Hours__c &lt; 0 || Sat_Hours__c &gt; 24 || Sun_Hours__c &lt; 0 || Sun_Hours__c &gt; 24</errorConditionFormula>
+    <errorMessage>Each day&apos;s hours must be between 0 and 24.</errorMessage>
+</ValidationRule>
