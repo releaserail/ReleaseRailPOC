@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Commission_Range</fullName>
+    <active>true</active>
+    <description>Commission is a percentage of the bill rate.</description>
+    <errorConditionFormula>NOT(ISBLANK(Commission_Percent__c)) &amp;&amp; (Commission_Percent__c &lt; 0 || Commission_Percent__c &gt; 1)</errorConditionFormula>
+    <errorDisplayField>Commission_Percent__c</errorDisplayField>
+    <errorMessage>Employer Commission % must be between 0% and 100%.</errorMessage>
+</ValidationRule>

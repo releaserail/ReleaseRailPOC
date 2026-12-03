@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <ExtlClntAppGlobalOauthSettings xmlns="http://soap.sforce.com/2006/04/metadata">
     <callbackUrl>https://3-151-22-142.sslip.io/orgs/callback</callbackUrl>
-    <consumerKey>3MVG9HtWXcDGV.nHbOhfNhaPVdzEiAn7Y5pKeuFe4mlDqqQ9gZar1wt6CB4mB7Qfgbn7DKJlWzUcQNNlxsY2x</consumerKey>
+    <consumerKey>3MVG9rZjd7MXFdLhF6R7RF99hTlMvGG9A1jTIwLR9svpoIoDne8qoKxGe9JjucdYSwaweXks5StSHFTzYWMKZ</consumerKey>
     <externalClientApplication>Devops</externalClientApplication>
     <isClientCredentialsFlowEnabled>false</isClientCredentialsFlowEnabled>
     <isCodeCredFlowEnabled>false</isCodeCredFlowEnabled>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>This_Week</fullName>
+    <columns>NAME</columns>
+    <columns>Consultant__c</columns>
+    <columns>Assignment__c</columns>
+    <columns>Week_Start__c</columns>
+    <columns>Week_End__c</columns>
+    <columns>Hours__c</columns>
+    <columns>Status__c</columns>
+    <columns>Invoice__c</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>Week_Start__c</field>
+        <operation>equals</operation>
+        <value>THIS_WEEK</value>
+    </filters>
+    <label>This Week</label>
+</ListView>

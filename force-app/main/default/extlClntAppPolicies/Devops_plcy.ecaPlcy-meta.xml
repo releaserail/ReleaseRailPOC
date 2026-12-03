@@ -4,5 +4,5 @@
     <isEnabled>true</isEnabled>
     <isOauthPluginEnabled>true</isOauthPluginEnabled>
     <label>Devops_plcy</label>
-    <startPage>None</startPage>
+    <startPage>OAuth</startPage>
 </ExtlClntAppConfigurablePolicies>

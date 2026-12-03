@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Set_User_ID__c</fullName>
+    <description>Write-only. A trigger hashes the value into User ID Hash/Salt and clears this field on save.</description>
+    <externalId>false</externalId>
+    <inlineHelpText>Type a new portal User ID for this consultant and save. It is stored only as a secure hash and this field is cleared.</inlineHelpText>
+    <label>Set User ID</label>
+    <length>255</length>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>
