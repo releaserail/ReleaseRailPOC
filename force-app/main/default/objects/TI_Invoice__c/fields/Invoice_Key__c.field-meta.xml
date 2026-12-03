@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Invoice_Key__c</fullName>
+    <caseSensitive>false</caseSensitive>
+    <description>AssignmentId|YYYY-MM. Enforces one invoice per assignment and month.</description>
+    <externalId>true</externalId>
+    <label>Invoice Key</label>
+    <length>40</length>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>true</unique>
+</CustomField>

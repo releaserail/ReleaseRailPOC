@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Automation_Mode__c</fullName>
+    <description>Controls the monthly invoice job (design section 10). Logo is stored as a File on this record.</description>
+    <label>Automation Mode</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Draft Only</fullName>
+                <default>true</default>
+                <label>Draft Only</label>
+            </value>
+            <value>
+                <fullName>Auto Send</fullName>
+                <default>false</default>
+                <label>Auto Send</label>
+            </value>
+            <value>
+                <fullName>Paused</fullName>
+                <default>false</default>
+                <label>Paused</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>
